@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursing Practice Exam</title>
+<style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; background: #f9f9f9; }
+    h1 { text-align: center; color: #2c3e50; }
+    .question { margin-bottom: 15px; padding: 10px; background: #fff; border-radius: 5px; box-shadow: 0 0 5px #ccc; }
+    .options { margin-left: 20px; }
+    .options label { display: block; margin-bottom: 5px; }
+    button { margin-top: 20px; padding: 10px 20px; background: #2980b9; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #3498db; }
+    #score { margin-top: 20px; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>Nursing Practice Exam</h1>
+
+<form id="examForm">
+
+<!-- 50 Questions -->
+<div class="question">
+1. A 58-year-old male with chest pain radiating to the left arm arrives at the ER. Which is the nurse’s PRIORITY action?
+<div class="options">
+<label><input type="radio" name="q1" value="A"> A. Secure consent for admission</label>
+<label><input type="radio" name="q1" value="B"> B. Obtain 12-lead ECG</label>
+<label><input type="radio" name="q1" value="C"> C. Administer oral analgesic</label>
+<label><input type="radio" name="q1" value="D"> D. Insert Foley catheter</label>
+</div>
+</div>
+
+<div class="question">
+2. A patient with heart failure presents with crackles and dyspnea. Which mechanism explains pulmonary congestion?
+<div class="options">
+<label><input type="radio" name="q2" value="A"> A. Increased right ventricular output</label>
+<label><input type="radio" name="q2" value="B"> B. Decreased preload</label>
+<label><input type="radio" name="q2" value="C"> C. Left ventricular failure causing blood backflow</label>
+<label><input type="radio" name="q2" value="D"> D. Increased hemoglobin concentration</label>
+</div>
+</div>
+
+<div class="question">
+3. A hypertensive patient suddenly develops slurred speech and right-sided weakness. The nurse suspects:
+<div class="options">
+<label><input type="radio" name="q3" value="A"> A. Hypoglycemia</label>
+<label><input type="radio" name="q3" value="B"> B. TIA</label>
+<label><input type="radio" name="q3" value="C"> C. Stroke</label>
+<label><input type="radio" name="q3" value="D"> D. Bell’s palsy</label>
+</div>
+</div>
+
+<div class="question">
+4. A COPD patient has ABG: pH 7.30, PaCO₂ 55, HCO₃ 26. Interpretation?
+<div class="options">
+<label><input type="radio" name="q4" value="A"> A. Respiratory alkalosis</label>
+<label><input type="radio" name="q4" value="B"> B. Metabolic acidosis</label>
+<label><input type="radio" name="q4" value="C"> C. Respiratory acidosis</label>
+<label><input type="radio" name="q4" value="D"> D. Compensated metabolic alkalosis</label>
+</div>
+</div>
+
+<div class="question">
+5. A diabetic patient is unconscious. Blood glucose: 38 mg/dL. Priority action?
+<div class="options">
+<label><input type="radio" name="q5" value="A"> A. IV insulin</label>
+<label><input type="radio" name="q5" value="B"> B. IM glucagon</label>
+<label><input type="radio" name="q5" value="C"> C. Oral glucose</label>
+<label><input type="radio" name="q5" value="D"> D. IV potassium</label>
+</div>
+</div>
+
+<div class="question">
+6. A CKD patient has potassium 6.5 mEq/L. ECG shows peaked T waves. The nurse prepares to give:
+<div class="options">
+<label><input type="radio" name="q6" value="A"> A. Furosemide</label>
+<label><input type="radio" name="q6" value="B"> B. Calcium gluconate</label>
+<label><input type="radio" name="q6" value="C"> C. Sodium chloride</label>
+<label><input type="radio" name="q6" value="D"> D. Spironolactone</label>
+</div>
+</div>
+
+<div class="question">
+7. A patient with liver cirrhosis has ascites. Which diet is appropriate?
+<div class="options">
+<label><input type="radio" name="q7" value="A"> A. High sodium</label>
+<label><input type="radio" name="q7" value="B"> B. Low protein</label>
+<label><input type="radio" name="q7" value="C"> C. Low sodium</label>
+<label><input type="radio" name="q7" value="D"> D. High fat</label>
+</div>
+</div>
+
+<div class="question">
+8. A post-thyroidectomy patient develops stridor. Nurse’s first action?
+<div class="options">
+<label><input type="radio" name="q8" value="A"> A. Elevate HOB</label>
+<label><input type="radio" name="q8" value="B"> B. Suction airway</label>
+<label><input type="radio" name="q8" value="C"> C. Prepare for emergency tracheostomy</label>
+<label><input type="radio" name="q8" value="D"> D. Encourage coughing</label>
+</div>
+</div>
+
+<div class="question">
+9. A patient with increased ICP shows Cushing’s triad. Which finding is included?
+<div class="options">
+<label><input type="radio" name="q9" value="A"> A. Tachycardia</label>
+<label><input type="radio" name="q9" value="B"> B. Hypotension</label>
+<label><input type="radio" name="q9" value="C"> C. Bradycardia</label>
+<label><input type="radio" name="q9" value="D"> D. Shallow respirations</label>
+</div>
+</div>
+
+<div class="question">
+10. A patient with pancreatitis complains of severe epigastric pain radiating to the back. Best nursing intervention?
+<div class="options">
+<label><input type="radio" name="q10" value="A"> A. Encourage oral fluids</label>
+<label><input type="radio" name="q10" value="B"> B. Supine position</label>
+<label><input type="radio" name="q10" value="C"> C. NPO status</label>
+<label><input type="radio" name="q10" value="D"> D. High-fat diet</label>
+</div>
+</div>
+
+<!-- EMERGENCY & CRITICAL CARE -->
+<div class="question">
+11. A trauma patient with BP 80/50, HR 130, cool clammy skin is in:
+<div class="options">
+<label><input type="radio" name="q11" value="A"> A. Neurogenic shock</label>
+<label><input type="radio" name="q11" value="B"> B. Cardiogenic shock</label>
+<label><input type="radio" name="q11" value="C"> C. Hypovolemic shock</label>
+<label><input type="radio" name="q11" value="D"> D. Septic shock</label>
+</div>
+</div>
+
+<div class="question">
+12. During CPR in adult cardiac arrest, compression-to-ventilation ratio is:
+<div class="options">
+<label><input type="radio" name="q12" value="A"> A. 15:2</label>
+<label><input type="radio" name="q12" value="B"> B. 30:2</label>
+<label><input type="radio" name="q12" value="C"> C. 5:1</label>
+<label><input type="radio" name="q12" value="D"> D. Continuous 10:1</label>
+</div>
+</div>
+
+<div class="question">
+13. A patient with tension pneumothorax presents with tracheal deviation. Immediate action?
+<div class="options">
+<label><input type="radio" name="q13" value="A"> A. Oxygen via nasal cannula</label>
+<label><input type="radio" name="q13" value="B"> B. Chest tube insertion</label>
+<label><input type="radio" name="q13" value="C"> C. Nebulization</label>
+<label><input type="radio" name="q13" value="D"> D. Encourage coughing</label>
+</div>
+</div>
+
+<div class="question">
+14. In mass casualty triage, a patient with respirations 8/min is tagged:
+<div class="options">
+<label><input type="radio" name="q14" value="A"> A. Green</label>
+<label><input type="radio" name="q14" value="B"> B. Yellow</label>
+<label><input type="radio" name="q14" value="C"> C. Red</label>
+<label><input type="radio" name="q14" value="D"> D. Black</label>
+</div>
+</div>
+
+<div class="question">
+15. A patient in septic shock requires which initial fluid?
+<div class="options">
+<label><input type="radio" name="q15" value="A"> A. D5W</label>
+<label><input type="radio" name="q15" value="B"> B. Lactated Ringer’s</label>
+<label><input type="radio" name="q15" value="C"> C. Colloid</label>
+<label><input type="radio" name="q15" value="D"> D. Hypertonic saline</label>
+</div>
+</div>
+
+<!-- PHARMACOLOGY & SAFE MEDICATION -->
+<div class="question">
+16. Before administering digoxin, the nurse checks:
+<div class="options">
+<label><input type="radio" name="q16" value="A"> A. Blood pressure</label>
+<label><input type="radio" name="q16" value="B"> B. Temperature</label>
+<label><input type="radio" name="q16" value="C"> C. Apical pulse</label>
+<label><input type="radio" name="q16" value="D"> D. Respiratory rate</label>
+</div>
+</div>
+
+<div class="question">
+17. A patient on heparin infusion. Which lab monitors therapeutic effect?
+<div class="options">
+<label><input type="radio" name="q17" value="A"> A. PT</label>
+<label><input type="radio" name="q17" value="B"> B. INR</label>
+<label><input type="radio" name="q17" value="C"> C. aPTT</label>
+<label><input type="radio" name="q17" value="D"> D. Platelet count</label>
+</div>
+</div>
+
+<div class="question">
+18. Insulin regular is administered:
+<div class="options">
+<label><input type="radio" name="q18" value="A"> A. Subcutaneously only</label>
+<label><input type="radio" name="q18" value="B"> B. IV only</label>
+<label><input type="radio" name="q18" value="C"> C. Subcutaneous or IV</label>
+<label><input type="radio" name="q18" value="D"> D. IM only</label>
+</div>
+</div>
+
+<div class="question">
+19. A patient receiving morphine becomes drowsy, RR 8/min. Antidote?
+<div class="options">
+<label><input type="radio" name="q19" value="A"> A. Flumazenil</label>
+<label><input type="radio" name="q19" value="B"> B. Naloxone</label>
+<label><input type="radio" name="q19" value="C"> C. Atropine</label>
+<label><input type="radio" name="q19" value="D"> D. Epinephrine</label>
+</div>
+</div>
+
+<div class="question">
+20. The “10 rights” of medication primarily ensure:
+<div class="options">
+<label><input type="radio" name="q20" value="A"> A. Faster drug administration</label>
+<label><input type="radio" name="q20" value="B"> B. Legal protection only</label>
+<label><input type="radio" name="q20" value="C"> C. Patient safety</label>
+<label><input type="radio" name="q20" value="D"> D. Physician compliance</label>
+</div>
+</div>
+
+<div class="question">
+21. Best prevention of hospital-acquired infection?
+<div class="options">
+<label><input type="radio" name="q21" value="A"> A. Gloves only</label>
+<label><input type="radio" name="q21" value="B"> B. Hand hygiene</label>
+<label><input type="radio" name="q21" value="C"> C. Antibiotics</label>
+<label><input type="radio" name="q21" value="D"> D. Isolation rooms</label>
+</div>
+</div>
+
+<div class="question">
+22. A TB patient requires:
+<div class="options">
+<label><input type="radio" name="q22" value="A"> A. Contact precaution</label>
+<label><input type="radio" name="q22" value="B"> B. Droplet precaution</label>
+<label><input type="radio" name="q22" value="C"> C. Airborne precaution</label>
+<label><input type="radio" name="q22" value="D"> D. Standard precaution only</label>
+</div>
+</div>
+
+<div class="question">
+23. Needle-stick injury. First action?
+<div class="options">
+<label><input type="radio" name="q23" value="A"> A. Report immediately</label>
+<label><input type="radio" name="q23" value="B"> B. Wash with soap and water</label>
+<label><input type="radio" name="q23" value="C"> C. Apply alcohol</label>
+<label><input type="radio" name="q23" value="D"> D. Ignore if small</label>
+</div>
+</div>
+
+<div class="question">
+24. A fall-risk patient should have:
+<div class="options">
+<label><input type="radio" name="q24" value="A"> A. Raised 4 side rails</label>
+<label><input type="radio" name="q24" value="B"> B. Call bell within reach</label>
+<label><input type="radio" name="q24" value="C"> C. Bed at highest level</label>
+<label><input type="radio" name="q24" value="D"> D. Dim lights</label>
+</div>
+</div>
+
+<div class="question">
+25. Medication error occurred. Nurse should:
+<div class="options">
+<label><input type="radio" name="q25" value="A"> A. Hide incident</label>
+<label><input type="radio" name="q25" value="B"> B. Document objectively and report</label>
+<label><input type="radio" name="q25" value="C"> C. Inform family only</label>
+<label><input type="radio" name="q25" value="D"> D. Ignore if no harm</label>
+</div>
+</div>
+
+<div class="question">
+26. A woman with BP 160/110, proteinuria 3+. Diagnosis?
+<div class="options">
+<label><input type="radio" name="q26" value="A"> A. Gestational HTN</label>
+<label><input type="radio" name="q26" value="B"> B. Mild preeclampsia</label>
+<label><input type="radio" name="q26" value="C"> C. Severe preeclampsia</label>
+<label><input type="radio" name="q26" value="D"> D. Eclampsia</label>
+</div>
+</div>
+
+<div class="question">
+27. Magnesium sulfate toxicity sign?
+<div class="options">
+<label><input type="radio" name="q27" value="A"> A. Hyperreflexia</label>
+<label><input type="radio" name="q27" value="B"> B. RR 10/min</label>
+<label><input type="radio" name="q27" value="C"> C. BP 150/100</label>
+<label><input type="radio" name="q27" value="D"> D. Tachycardia</label>
+</div>
+</div>
+
+<div class="question">
+28. Newborn with APGAR 6 at 1 minute. First action?
+<div class="options">
+<label><input type="radio" name="q28" value="A"> A. Immediate intubation</label>
+<label><input type="radio" name="q28" value="B"> B. Gentle stimulation</label>
+<label><input type="radio" name="q28" value="C"> C. Chest compressions</label>
+<label><input type="radio" name="q28" value="D"> D. Epinephrine</label>
+</div>
+</div>
+
+<div class="question">
+29. Child with dehydration and sunken fontanel. Priority?
+<div class="options">
+<label><input type="radio" name="q29" value="A"> A. ORS</label>
+<label><input type="radio" name="q29" value="B"> B. IV fluid</label>
+<label><input type="radio" name="q29" value="C"> C. Antibiotic</label>
+<label><input type="radio" name="q29" value="D"> D. Antipyretic</label>
+</div>
+</div>
+
+<div class="question">
+30. A postpartum mother with boggy uterus. Intervention?
+<div class="options">
+<label><input type="radio" name="q30" value="A"> A. Fundal massage</label>
+<label><input type="radio" name="q30" value="B"> B. Encourage ambulation</label>
+<label><input type="radio" name="q30" value="C"> C. Cold compress</label>
+<label><input type="radio" name="q30" value="D"> D. Trendelenburg</label>
+</div>
+</div>
+
+<div class="question">
+31. A suicidal patient says, “I want to die.” Nurse responds:
+<div class="options">
+<label><input type="radio" name="q31" value="A"> A. “Don’t say that.”</label>
+<label><input type="radio" name="q31" value="B"> B. “Why?”</label>
+<label><input type="radio" name="q31" value="C"> C. “Are you planning to harm yourself?”</label>
+<label><input type="radio" name="q31" value="D"> D. Ignore statement</label>
+</div>
+</div>
+
+<div class="question">
+32. Patient hearing voices. Appropriate response?
+<div class="options">
+<label><input type="radio" name="q32" value="A"> A. “The voices are real.”</label>
+<label><input type="radio" name="q32" value="B"> B. “I don’t hear voices, but I know they are real to you.”</label>
+<label><input type="radio" name="q32" value="C"> C. Change topic</label>
+<label><input type="radio" name="q32" value="D"> D. Laugh</label>
+</div>
+</div>
+
+<div class="question">
+33. Lithium toxicity sign?
+<div class="options">
+<label><input type="radio" name="q33" value="A"> A. Tremors</label>
+<label><input type="radio" name="q33" value="B"> B. Constipation</label>
+<label><input type="radio" name="q33" value="C"> C. Hypertension</label>
+<label><input type="radio" name="q33" value="D"> D. Polyuria</label>
+</div>
+</div>
+
+<div class="question">
+34. Patient pacing and agitated. First approach?
+<div class="options">
+<label><input type="radio" name="q34" value="A"> A. Restrain immediately</label>
+<label><input type="radio" name="q34" value="B"> B. Offer PRN sedation</label>
+<label><input type="radio" name="q34" value="C"> C. Use calm communication</label>
+<label><input type="radio" name="q34" value="D"> D. Ignore</label>
+</div>
+</div>
+
+<div class="question">
+35. Confidentiality may be broken when:
+<div class="options">
+<label><input type="radio" name="q35" value="A"> A. Patient requests</label>
+<label><input type="radio" name="q35" value="B"> B. Risk of harm to others</label>
+<label><input type="radio" name="q35" value="C"> C. Nurse is curious</label>
+<label><input type="radio" name="q35" value="D"> D. Family asks</label>
+</div>
+</div>
+
+<div class="question">
+36. IV infiltration sign?
+<div class="options">
+<label><input type="radio" name="q36" value="A"> A. Redness, warmth</label>
+<label><input type="radio" name="q36" value="B"> B. Swelling, coolness</label>
+<label><input type="radio" name="q36" value="C"> C. Purulent drainage</label>
+<label><input type="radio" name="q36" value="D"> D. Bleeding</label>
+</div>
+</div>
+
+<div class="question">
+37. First sign of fluid overload?
+<div class="options">
+<label><input type="radio" name="q37" value="A"> A. Crackles</label>
+<label><input type="radio" name="q37" value="B"> B. Weight loss</label>
+<label><input type="radio" name="q37" value="C"> C. Dry mucosa</label>
+<label><input type="radio" name="q37" value="D"> D. Bradycardia</label>
+</div>
+</div>
+
+<div class="question">
+38. 1L PNSS over 8 hrs. Drops/min (15 gtt set)?
+<div class="options">
+<label><input type="radio" name="q38" value="A"> A. 25</label>
+<label><input type="radio" name="q38" value="B"> B. 31</label>
+<label><input type="radio" name="q38" value="C"> C. 40</label>
+<label><input type="radio" name="q38" value="D"> D. 60</label>
+</div>
+</div>
+
+<div class="question">
+39. Hyponatremia symptom?
+<div class="options">
+<label><input type="radio" name="q39" value="A"> A. Confusion</label>
+<label><input type="radio" name="q39" value="B"> B. Hypertension</label>
+<label><input type="radio" name="q39" value="C"> C. Hyperreflexia</label>
+<label><input type="radio" name="q39" value="D"> D. Edema only</label>
+</div>
+</div>
+
+<div class="question">
+40. Blood transfusion reaction suspected. Action?
+<div class="options">
+<label><input type="radio" name="q40" value="A"> A. Slow infusion</label>
+<label><input type="radio" name="q40" value="B"> B. Stop transfusion</label>
+<label><input type="radio" name="q40" value="C"> C. Increase rate</label>
+<label><input type="radio" name="q40" value="D"> D. Flush line</label>
+</div>
+</div>
+
+<div class="question">
+41. Informed consent is primarily responsibility of:
+<div class="options">
+<label><input type="radio" name="q41" value="A"> A. Nurse</label>
+<label><input type="radio" name="q41" value="B"> B. Physician</label>
+<label><input type="radio" name="q41" value="C"> C. Patient</label>
+<label><input type="radio" name="q41" value="D"> D. Relative</label>
+</div>
+</div>
+
+<div class="question">
+42. Charting must be:
+<div class="options">
+<label><input type="radio" name="q42" value="A"> A. Narrative only</label>
+<label><input type="radio" name="q42" value="B"> B. Timely and factual</label>
+<label><input type="radio" name="q42" value="C"> C. Opinionated</label>
+<label><input type="radio" name="q42" value="D"> D. Delayed</label>
+</div>
+</div>
+
+<div class="question">
+43. A patient refuses treatment. Nurse should:
+<div class="options">
+<label><input type="radio" name="q43" value="A"> A. Force compliance</label>
+<label><input type="radio" name="q43" value="B"> B. Respect decision</label>
+<label><input type="radio" name="q43" value="C"> C. Call police</label>
+<label><input type="radio" name="q43" value="D"> D. Ignore</label>
+</div>
+</div>
+
+<div class="question">
+44. RA 9173 refers to:
+<div class="options">
+<label><input type="radio" name="q44" value="A"> A. Medical Act</label>
+<label><input type="radio" name="q44" value="B"> B. Nursing Act of 2002</label>
+<label><input type="radio" name="q44" value="C"> C. Pharmacy Law</label>
+<label><input type="radio" name="q44" value="D"> D. Midwifery Law</label>
+</div>
+</div>
+
+<div class="question">
+45. DOH infection reporting is required for:
+<div class="options">
+<label><input type="radio" name="q45" value="A"> A. Gossip</label>
+<label><input type="radio" name="q45" value="B"> B. Notifiable diseases</label>
+<label><input type="radio" name="q45" value="C"> C. Personal cases</label>
+<label><input type="radio" name="q45" value="D"> D. All admissions</label>
+</div>
+</div>
+
+<div class="question">
+46. START triage assesses first:
+<div class="options">
+<label><input type="radio" name="q46" value="A"> A. BP</label>
+<label><input type="radio" name="q46" value="B"> B. Respiration</label>
+<label><input type="radio" name="q46" value="C"> C. Pupils</label>
+<label><input type="radio" name="q46" value="D"> D. History</label>
+</div>
+</div>
+
+<div class="question">
+47. Patient walking wounded tagged:
+<div class="options">
+<label><input type="radio" name="q47" value="A"> A. Red</label>
+<label><input type="radio" name="q47" value="B"> B. Yellow</label>
+<label><input type="radio" name="q47" value="C"> C. Green</label>
+<label><input type="radio" name="q47" value="D"> D. Black</label>
+</div>
+</div>
+
+<div class="question">
+48. In earthquake response, nurse ensures:
+<div class="options">
+<label><input type="radio" name="q48" value="A"> A. Elevator use</label>
+<label><input type="radio" name="q48" value="B"> B. Clear exits</label>
+<label><input type="radio" name="q48" value="C"> C. Running</label>
+<label><input type="radio" name="q48" value="D"> D. Lock doors</label>
+</div>
+</div>
+
+<div class="question">
+49. Code Blue means:
+<div class="options">
+<label><input type="radio" name="q49" value="A"> A. Fire</label>
+<label><input type="radio" name="q49" value="B"> B. Cardiac arrest</label>
+<label><input type="radio" name="q49" value="C"> C. Bomb threat</label>
+<label><input type="radio" name="q49" value="D"> D. Flood</label>
+</div>
+</div>
+
+<div class="question">
+50. As a Nurse I in government hospital, accountability means:
+<div class="options">
+<label><input type="radio" name="q50" value="A"> A. Following orders blindly</label>
+<label><input type="radio" name="q50" value="B"> B. Accepting responsibility for actions</label>
+<label><input type="radio" name="q50" value="C"> C. Delegating all tasks</label>
+<label><input type="radio" name="q50" value="D"> D. Avoiding documentation</label>
+</div>
+</div>
+
+<button type="button" onclick="calculateScore()">Submit Exam</button>
+</form>
+
+<div id="score"></div>
+<div id="message" style="margin-top:10px; font-weight:bold; font-size:1.2em; color:#e74c3c;"></div>
+
+<script>
+const answers = {
+q1: "B", q2: "C", q3: "C", q4: "C", q5: "B",
+q6: "B", q7: "C", q8: "C", q9: "C", q10: "C",
+q11: "C", q12: "B", q13: "B", q14: "D", q15: "B",
+q16: "C", q17: "C", q18: "C", q19: "B", q20: "C",
+q21: "B", q22: "C", q23: "B", q24: "B", q25: "B",
+q26: "C", q27: "B", q28: "B", q29: "B", q30: "A",
+q31: "C", q32: "B", q33: "A", q34: "C", q35: "B",
+q36: "B", q37: "A", q38: "B", q39: "A", q40: "B",
+q41: "B", q42: "B", q43: "B", q44: "B", q45: "B",
+q46: "B", q47: "C", q48: "B", q49: "B", q50: "B"
+};
+
+function calculateScore() {
+    let score = 0;
+    for (let i = 1; i <= 50; i++) {
+        const q = document.querySelector(`input[name=q${i}]:checked`);
+        if (q && q.value === answers[`q${i}`]) { score++; }
+    }
+    document.getElementById("score").innerHTML = `Your Score: ${score}/50`;
+
+    // Motivation message based on score
+    let msg = "";
+    if (score >= 45) {
+        msg = "Congrats love! I’m so proud of you 😘💖";
+    } else if (score >= 35) {
+        msg = "Great job, babe! Keep going, I believe in you 💕";
+    } else if (score >= 25) {
+        msg = "You’re doing well, love! Let’s study together more 😘";
+    } else {
+        msg = "Don’t worry, love! You got this, we’ll practice more 💖";
+    }
+    document.getElementById("message").innerHTML = msg;
+}
+</script>
